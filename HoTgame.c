@@ -8,12 +8,12 @@ int main(){
 
   printf("Tossing a coin...\n");
   for(i=0;i<3;i++){
-    toss=rand()%2;
+    toss=rand()%10+1;
     printf("Round %d: ",i+1);
-    if(toss==0){
+    if(toss<=5){
       printf("Heads\n");
       head++;
-    }else{
+    }else if(toss>=6){
       printf("Tails\n");
       tail++;
     }
